@@ -1,4 +1,4 @@
-const BASE_URL = import.meta.env.VITE_API_URL || 'https://mc-lms-be.onrender.com/api';
+const BASE_URL = import.meta.env.VITE_API_URL || 'https://lms-be-6fng.onrender.com/api';
 
 const getHeaders = () => ({
   'Authorization': `Bearer ${localStorage.getItem('lms_token')}`,
